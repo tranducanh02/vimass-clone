@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.container-footer {
+    display: flex;
+    width: 100%;
+    height: auto;
+    justify-content: center;
+    flex-wrap: nowrap;
+    text-align: left;
+    font-family: auto;
+    line-height: 2;
+}
+.container-footer span,
+strong {
+  font-size: 15px;
+  color: white;
+}
+.container-footer .span-left {
+  margin-left: 50px;
+}
+.container-footer a {
+  font-size: 1rem;
+  color: white;
+  cursor: pointer;
+}
+.footer-bolck {
+  display: flex;
+  flex-flow: column;
+}
+.container-footer .footer-bolck--0 {
+  width: calc(33% - 5px);
+  height: auto;
+  margin-left: 5px;
+}
+.container-footer .footer-bolck--1 {
+  /*width: 25%;*/
+  width: 33%;
+  height: auto;
+}
+.container-footer .footer-bolck--2 {
+  width: 34%;
+  height: auto;
+}
+/*.container-footer .footer-bolck--3{
+    width: 21%;
+    height: auto;;
+}*/
+.footer-bolck .footer-bolck__item {
+  width: 100%;
+  padding: 3px;
+  height: 32px;
+  display: flex;
+  flex-shrink: 1;
+  flex-flow: column;
+}
+@media screen and (min-width: 1368px) {
+  .container-footer .footer-bolck--0 {
+    width: calc(46% - 5px);
+    display: flex;
+    flex-grow: 5;
+    flex-shrink: 1;
+    height: auto;
+    margin-left: 5px;
+  }
+  .container-footer .footer-bolck--1 {
+    /* width: 41%; */
+    width: 25%;
+    display: flex;
+    flex-grow: 5;
+    flex-shrink: 1;
+    height: auto;
+  }
+  .container-footer .footer-bolck--2 {
+    width: 13%;
+    display: flex;
+    flex-grow: 1;
+    flex-shrink: 1;
+    height: auto;
+  }
+
+  .footer-bolck .footer-bolck__item {
+    width: 100%;
+    padding: 3px;
+    height: auto !important;
+    display: flex;
+    flex-shrink: 1;
+  }
+  .footer-bolck__item hr {
+    width: 217px;
+    height: 1px;
+    background: white;
+    margin: 15px 0;
+  }
+  .container-footer span,
+  strong {
+    /*font-size: 11px !important;*/
+    font-size: 0.9em !important;
+  }
+  .container-footer .span-left {
+    margin-left: 50px;
+  }
+  .container-footer a {
+    font-size: 0.9em !important;
+    color: white;
+    cursor: pointer;
+    text-align: inherit;
+  }
+}
+@media screen and (max-width: 1366px) {
+  .container-footer .footer-bolck--0 {
+    width: calc(46% - 5px);
+    display: flex;
+    flex-grow: 5;
+    flex-shrink: 1;
+    height: auto;
+    margin-left: 5px;
+  }
+  .container-footer .footer-bolck--1 {
+    width: 41%;
+    display: flex;
+    flex-grow: 5;
+    flex-shrink: 1;
+    height: auto;
+  }
+  .container-footer .footer-bolck--2 {
+    width: 13%;
+    display: flex;
+    flex-grow: 1;
+    flex-shrink: 1;
+    height: auto;
+  }
+
+  .footer-bolck .footer-bolck__item {
+    width: 100%;
+    padding: 3px;
+    height: auto;
+    display: flex;
+    flex-shrink: 1;
+  }
+  .footer-bolck__item hr {
+    width: 217px;
+    height: 1px;
+    background: white;
+    margin: 11px 0;
+  }
+  .container-footer span,
+  strong {
+    font-size: 0.8em;
+  }
+
+  .container-footer .span-left {
+    margin-left: 50px;
+  }
+  .container-footer a {
+    font-size: 0.8em;
+    cursor: pointer;
+    color: white;
+    text-align: inherit;
+  }
+  .span-l {
+    margin-left: 38px;
+  }
+  .col_footer1_menu a,
+  span {
+    font-size: 0.9em;
+  }
+}
+
+@media screen and (max-width: 500px) {
+  .container-footer {
+    display: flex;
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    flex-column: column;
+  }
+  .container-footer .footer-bolck--0 {
+    width: calc(100% - 15px);
+    height: auto;
+    margin-left: 15px;
+  }
+  .container-footer .footer-bolck--1 {
+    width: calc(100% - 15px);
+    height: auto;
+    margin-left: 15px;
+  }
+  .container-footer .footer-bolck--2 {
+    width: calc(100% - 15px);
+    height: auto;
+    margin-left: 15px;
+  }
+  .container-footer .footer-bolck--3 {
+    width: calc(100% - 15px);
+    height: auto;
+    margin-left: 15px;
+  }
+  .text-style {
+    text-align: center !important;
+  }
+
+  .m-t-41p {
+    margin-top: 0px !important;
+  }
+  .m-r-168p {
+    margin-right: 0 !important;
+  }
+}
+
+.w-23 {
+  width: 23% !important;
+}
+
+.w-13 {
+  width: 13% !important;
+}
+
+.me-10p {
+  margin-left: 10px;
+}
+.text-style {
+  text-align: left;
+}
+.h-58p {
+  height: 58px !important;
+}
+.m-r-168p {
+  margin-right: 130px;
+}
+.w-12 {
+  width: 12% !important;
+}
+.footer-bolck__item a {
+  color: white !important;
+}

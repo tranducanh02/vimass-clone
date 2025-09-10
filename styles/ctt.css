@@ -1,0 +1,716 @@
+*{
+    box-sizing: border-box;
+}
+
+#cttmain{
+    min-height: 350px;
+    margin: 2% 10%;
+    width: 80%;
+    border: 1px solid #126596;
+    padding: 0;
+    float: left;
+    height: auto;
+}
+#title{
+    text-align: center;
+    font-size: 18px;
+    background: #126596;
+    color: white;
+    width: 100%;
+    float: left;
+}
+
+/*#list-option {
+margin-top: 2em;
+}*/
+.list-option {
+    position: relative;
+    margin-top: 0.5em;
+    font-size: 20px;
+    color: #083175;
+    cursor: pointer;
+    display: flex;
+    padding-left: 23%;
+    border-top: 1px solid #126596;
+    padding-top: 0.7em;
+    text-align: center;
+
+    /*
+    display: flex;
+    justify-content: center;*/
+
+    /*width: 100%;
+    margin: 2% 0 0 25%;*/
+
+   /* position: relative;
+    margin: 1.5em auto 0 25%;
+    font-size: 20px;
+    color: #083175;
+    cursor: pointer;*/
+}
+
+.list-option img{
+    position: relative;
+    height: 70px;
+    width: 70px;
+}
+
+.list-option label{
+    position: absolute;
+    top: 25px;
+    text-align: center;
+    font-size: 18px;
+    margin: 0.7em 0 0 7%;
+}
+#btn-back{
+    margin: 20px 0 0 0;
+    color: white;
+    background-color: #aab2bd;
+    font-size: 15px;
+    height: 3em;
+    width: 10.5em;
+    text-align: center;
+    clear: both;
+}
+
+#option-atm{}
+
+#header-atm div{
+    margin-top: 20px;
+    width: 33%;
+    float: left;
+    text-align: center;
+}
+
+#header-atm img{
+    width: 50px;
+    position: relative;
+    top: -2em;
+}
+
+
+#option-atm #list-atm{
+    width: 60%;
+    text-align: center;
+    margin: 0 auto 0 auto;
+}
+
+.thanhtoan{
+    text-align: center;
+    margin: 20px auto;
+    color: white;
+    background-color: #126596;
+    font-size: 15px;
+    height: 3em;
+    width: 10.5em;
+}
+
+#option-visa{
+}
+
+#header-visa div{
+    margin-top: 20px;
+    width: 33%;
+    float: left;
+    text-align: center;
+}
+
+#header-visa img{
+    width: 50px;
+    position: relative;
+    top: -2em;
+}
+
+#content-visa{}
+
+
+
+/*
+ Popup Content*/
+
+.popup-qr {
+    text-align: center;
+    font-size: 1em;
+
+    position: relative;
+    background-color: #fefefe;
+    margin: 3em auto;
+    padding: 0;
+    border: 1px solid #888;
+    width: 55%;
+    min-height: 550px;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+    animation-name: animatetop;
+    animation-duration: 0.4s
+}
+ /*Add Animation*/
+@keyframes animatetop {
+    from {top: -100px; opacity: 0}
+    to {top: 0; opacity: 1}
+}
+
+.popup-qr #close-popup {
+    position: relative;
+    top: -1.3em;
+    left: 50%;
+    height: 20px;
+}
+
+
+
+.popup-qr #qrcode-pic{
+    text-align: center;
+    width: 40%;
+    float: left;
+}
+.popup-qr #mobile-banking{
+    float: right;
+    width: 60%;
+    padding-right: 10px;
+}
+
+.container {
+    width: 100%;
+    margin: 0 auto;
+    /*tắt đi do ảnh hưởng đến image bài viết*/
+    /*display: table;*/
+}
+.row{
+    display: table-row;
+}
+
+.col{
+    display: table-cell;
+}
+.bank-popup{
+    text-align: center;
+    width: 99%;
+    display: block;
+
+}
+.col img{
+    margin: 0 auto;
+}
+
+
+
+.bank-popup img{
+    margin: 0 auto;
+}
+
+.a{
+    width:33%;
+    -webkit-border-radius: 4px;
+    border-radius: 4px;
+    border: 1px solid #efefef;
+    -webkit-box-shadow: 0 0 8px 1px rgba(0,0,0,.05);
+    box-shadow: 0 0 8px 1px rgba(0,0,0,.05);
+}
+
+
+.a .bank-popup{
+    width: auto;
+    height: 55px;
+    margin: 5px;
+}
+
+
+
+#content-visa{
+    width: 70%;
+    margin: 0 auto 0 auto;
+    text-align: center;
+
+}
+
+#content-visa label{
+    margin-top: 10px;
+    width: 30%;
+    text-align: right;
+    float: left;
+    line-height: 17px;
+    color: #333;
+    font-weight: bold;
+    padding-right: 9px;
+    font-size: 12px;
+}
+
+#content-visa input{
+    border: none;
+    border-bottom: 1px dotted;
+    padding-left: 5px;
+    width: 70%;
+    float: left;
+    height: 28px;
+    font-weight: bold;
+}
+
+.payment-domestic{
+    margin-left: 18% !important;
+}
+
+/*cong thanh toan napas*/
+/*--------------Vietnam Airline ---------*/
+
+#page-main *{margin:0; padding:0;}
+#page-main {font-family:Tahoma; font-size:13px; color: #191919; line-height: 35px}
+#page-main a{text-decoration:none; outline:none}
+.copy a {text-decoration:underline; font-weight:bold;}
+#page-main a img{border:none}
+#page-main ul{list-style:none}
+.pagewrap {width: 777px; margin:0 3.5%; padding: 20px 0;float: left}
+#page-main {border:2px solid #c7a213; background:#fff}
+
+/*-------------<< Header >>--------------*/
+#header{    position: relative;
+    height: 90px;
+    padding: 1px;
+    text-align: center;
+    border-bottom: 1px solid #c7a213;}
+#logo {position: relative; /*top: 10px;*/ margin: 7px 20px; text-align: center;width: 95%;float: left;}
+.banklogo{position: relative; padding:1px; text-align: center; width:600px; float: left;}
+#page-main h1 a {display:block; width:240px; height: 32px; text-indent: -9999em}
+.link {float: right; padding: 7px 10px 0 0}
+.link a {float: right; margin: 0 0 0 42px}
+/*-------------<< //Header >>--------------*/
+
+/*-------------<< Container >>--------------*/
+#container {padding:8px 10px 0 8px;}
+#page-main .message {padding:25px 40px 10px 157px; }
+#page-main p.notice {
+    background: url(https://payment.napas.com.vn/images/padlock.gif) no-repeat left top;
+    padding: 5px 0 10px 35px;
+    line-height: 20px;
+}
+#page-main p.error {padding:5px 0 10px 35px; line-height: 20px; color: #ff0000;}
+#page-main .register {padding:1px; line-height: 20px; color: #000000; font-family:Arial; font-size:12px;}
+#page-main .tcb_note {padding:1px 0 0px 135px; line-height: 20px; color: #0000FF;}
+#page-main .info {padding: 10px 0 0px; width: 100%;position: relative;}
+#page-main .info li {padding: 0 0 3px 0;width: 100%;}
+#page-main .info-left-otp {float: left; width: 220px; padding: 0 6px 0 0; text-align:right; line-height:normal; }
+#page-main .info-left-otp p {background: url(https://payment.napas.com.vn/images/p-info-bg.png) no-repeat scroll right; padding: 3px 14px 0 0; }
+#page-main .info-left {float: left; width: 30%; padding: 4px 6px 0 0; text-align:right; line-height:normal; }
+#page-main .info-left p {
+    /*background: url(https://payment.napas.com.vn/images/p-info-bg.png) no-repeat scroll right; */
+    padding: 3px 5px 0 0; }
+#page-main .info-right {float: left; width: 70%;}
+#page-main .date {line-height:23px}
+#page-main .date input {float:left}
+#page-main .date span {float: left; padding: 0 6px;}
+#page-main .date p {padding: 0 0 0 17px; color: #7c7c7c; float:left}
+.cmdSmsOtp {border:1px solid #3b8cdb; background: #cccccc; height:22px; line-height:22px;padding:0 5px 0;width: 80px;}
+#page-main input.text {border:1px solid #3b8cdb; background: #ededed;  height:25px; line-height:25px;padding:2px 5px 0;}
+#page-main select {border:1px solid #3b8cdb; background: #ededed;  height:25px; line-height:25px;padding:2px 5px 0;}
+#page-main textarea {border:1px solid #3b8cdb; background: #ededed;  height:45px; line-height:20px;padding:2px 5px 0;}
+.text-l {width: 85%;}
+.text-otp {width: 300px}
+.text-s {width: 50px}
+.card-num {}
+.card-num input {float: left; margin: 0 17px 0 0}
+.card-num input.last {margin:0}
+.infoOnlyText {color: #000; line-height:normal; width: 700px;}
+.infoOnlyText ul li {padding: 0 0 6px 0}
+.submitvn_vna {background: url(https://payment.napas.com.vn/images/submit_vn.png) no-repeat left top; width: 103px; height: 35px; display: block; margin: 0 80px 0 0px; float:right; border: none}
+.submiten_vna {background: url(https://payment.napas.com.vn/images/submit_en.png) no-repeat left top; width: 103px; height: 35px; display: block; margin: 0 80px 0 0px; float:right; border: none}
+.submitvn {background: #61cfa0; width: 103px; height: 30px; display: block; margin: 0 0px 0 10px; float:right; border: none}
+.submiten {background: url(https://payment.napas.com.vn/images/submit_en.png) no-repeat left top; width: 103px; height: 35px; display: block; margin: 0 0px 0 10px; float:right; border: none}
+.otpen {background: url(https://payment.napas.com.vn/images/verify_en.png) no-repeat left top; width: 103px; height: 35px; display: block; margin: 0 60px 0 0; float:right; border: none}
+.otpvn {background: url(https://payment.napas.com.vn/images/verify_vn.png) no-repeat left top; width: 103px; height: 35px; display: block; margin: 0 60px 0 0; float:right; border: none}
+.cancelen {background: #61cfa0; width: 103px; height: 35px; display: block; margin: 0 80px 0 0; float:right; border: none}
+.cancelvn {background: #61cfa0; width: 103px; height: 30px; display: block; margin: 0 80px 0 0; float:right; border: none}
+.link-cont {padding: 0px 20px 12px 20px}
+.link-left {float:left; width:700px;}
+.link-left a {line-height: 20px; color: #000000; text-decoration:underline; outline:none; font-family:Arial; font-size:12px;}
+.link-right {float:right; width: 150px}
+.link-right a {float: right; margin: 0 0 0 6px}
+.link-right-seal {float:right; width: 90px}
+.infoOnlyText .info-right {padding-top: 3px}
+.bankImage {float: left; margin:20px 5px 10px 5px}
+/*-------------<< //Container >>--------------*/
+/*.link-left a {float: left; margin:0 4px 0 0}*/
+/*-------------<< Footer >>--------------*/
+#footernapas{clear:both; height: 36px; font-weight: bold; text-align:center; font-size:11px; line-height: 36px; background-color:#cbc6cc;}
+/*-------------<< //Footer >>--------------*/
+
+/* Clearfix */
+#page-main * html .clearfix {
+    height: 1%; /* IE5-6 */
+}
+
+.clearfix {
+    display: inline-block; /* IE7xhtml*/
+}
+
+html[xmlns] .clearfix {
+    display: block; /* O */
+}
+
+.clearfix:after {
+    clear: both;
+    content: ".";
+    display: block;
+    height: 0;
+    visibility: hidden;
+    line-height: 0;
+    font-size: 1px;
+    overflow: hidden;
+}
+#dsTK {
+    width: 300px;
+    float: left;
+    display: none;
+    z-index: 9999;
+    position: absolute;
+    top: 10px;
+    right: -140px;
+    border: 1px solid #007abb;
+    background: #f5f5f5;
+}
+
+#dsTK ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+#dsTK ul li {
+    width: 100%;
+    float: left;
+    padding: 1px 0 1px 1%;
+    border-bottom: 1px dotted #e5e5e5;
+    position: relative;
+    height: auto !important;
+    cursor: pointer;
+}
+#dsTK ul li:hover{background: #73c8f5;}
+#dsTK ul li span.imgtk {
+    margin: 0px 3px;
+    line-height: 36px;
+    width: auto;
+    float: left;
+    text-align: center;
+}
+#dsTK ul li span.titletk {
+    height: 35px;
+    float: left;
+    width: 75%;
+    overflow: hidden;
+    margin-left: 5px;
+    line-height: 35px;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    text-align: left;
+    color: #007abb;
+}
+#dsTK ul li span img {
+    max-height: 40px;
+    max-width: 40px;
+}
+
+
+.menunapasleft ul{
+    width: 100%;
+    float: left;
+    list-style: none;
+}
+.menunapasleft ul li{
+    height: 35px;
+    line-height: 35px;
+    border: 1px solid #007abb;
+    margin: 5px 0;
+    cursor: pointer;
+}
+
+.menunapasleft ul li img{
+    width: 30px;
+    float: left;
+    margin: 2px;
+}
+.menunapasleft ul li span{
+    float: left;
+    margin-left: 5px;
+    font-size: 20px;
+}
+.menunapasleftActive{
+   font-weight: bold;
+    color: #007abb;
+}
+
+#body_NT{
+    width: 100%;float: left;margin-top: 10px;
+}
+#body_NT ul {
+    list-style: none;
+    margin: 0;
+    margin-left: 10px;
+    padding: 0;
+}
+#body_NT ul li{
+    padding: 3px;
+    border-bottom: 1px solid #007abb;
+    cursor: pointer;
+    height: 35px;
+}
+
+#body_NT ul li:hover{
+    color: #007abb;
+}
+
+#body_NT ul li div{
+    width: 100%;float: left;
+}
+#body_NT ul li div img{
+    width: 25px;float: left;
+}
+#body_NT ul li div span{
+    float: left;
+    line-height: 30px;
+    text-overflow: ellipsis;
+    overflow: hidden;
+    white-space: nowrap;
+}
+.adr{
+    width: 424px;
+    height: 859px;
+    background: url("../images/androidbg1.png") no-repeat top;
+    margin: 0 auto;
+}
+
+.dvtt
+{
+    width: 24%;
+    float: left;
+    background: white;
+    text-align: center;
+    color: #000000;
+    height: 30px;
+    line-height: 30px;
+    border: 1px solid;
+    cursor: pointer;
+}
+
+.dvttactive
+{
+    background: #007abb;
+    border: none;
+    color: white;
+}
+
+.popupNganHang
+{
+    width: 50%!important;
+}
+
+
+/*style qr*/
+#list_nganhang
+{
+    width: 98%;
+    margin-left: 5px;
+    border: 1px solid;
+    border-radius: 0px 0px 5px 5px;
+    z-index: 10;
+    display: none;
+    position: relative;
+    margin-top: 44px;
+    background: aliceblue;
+    height: 325px;
+    overflow-y: auto;
+}
+.dv_dsnh
+{
+    width: 100%;
+    float: left;
+    height: 35px;
+    cursor: pointer;
+    background: aliceblue;
+    border-bottom: 1px solid #19AAD8;
+    border-bottom-style: dotted;
+}
+.dv_dsnh :hover
+{
+    background: #18C0DF;
+    color: #f5f5f5;
+    font-weight: bold;
+}
+
+.dv_imgnh
+{
+    width: 70px;
+    float: left;
+    line-height: 30px;
+}
+.dv_imgnh img{
+    max-width: 70px;
+    max-height: 100%;
+}
+.dv_tennh
+{
+    /*width: 80%;*/
+    float: left;
+    margin-left: 1%;
+    line-height: 30px;
+}
+
+@media screen and (max-width:1360px){
+    .menunapasleft
+    {
+        width: 100%!important;
+        float: left;
+    }
+}
+@media screen and (max-width:714px){
+    .menunapasleft
+    {
+        width: 100%!important;
+        float: left;
+    }
+    .congthanhtoanthenoidia
+    {
+        width: 100%!important;
+    }
+    .congthanhtoanthequocte
+    {
+        width: 100%!important;
+    }
+    #page-main .info-right
+    {
+        width: 100%!important;
+    }
+
+    #page-main textarea{
+        width: 90%;
+    }
+    .text-l{width: 90%;}
+}
+
+
+/*GOP THANH TOAN QUA THE*/
+
+.congthanhtoanthenoidia
+{
+    width: 60%;
+    float: left;
+}
+.congthanhtoanthenoidia h2{
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin: 10px 0px 0px 0px;
+}
+.congthanhtoanthequocte
+{
+    width: 40%;
+    float: left;
+}
+.congthanhtoanthequocte h2{
+    width: 100%;
+    float: left;
+    text-align: center;
+    margin: 10px 0px 0px 0px;
+}
+
+.pagewrap{
+    width: 96%;
+    margin: 0 2%;
+    padding: 20px 0;
+    float: left;
+}
+.pagewrap div#page-main
+{
+    min-height: 390px;
+}
+.menunapasleft {
+    width: 35%;
+    float: left;
+    padding: 20px 0;
+}
+.menunapasleft_qt {
+    width: 96%;
+    float: left;
+}
+.menunapasleft ul {
+    width: 89%;
+    float: left;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    padding-left: 10.5%;
+}
+.mucphi {
+    width: 100%;
+    float: left;
+}
+#mucPhi {
+    width: 93%;
+    float: left;
+    margin-left: 3%;
+}
+#congthanhtoan{width: 60%;}
+@media screen and (max-width:714px){
+    .payment-domestic{
+        margin-left: 0%;
+    }
+}
+
+.mySlides {display: none;}
+img {vertical-align: middle;}
+
+/* Slideshow container */
+.slideshow-container {
+  max-width: 1000px;
+  /* position: relative; */
+  margin: auto;
+}
+
+/* Caption text */
+.text {
+  color: #f2f2f2;
+  font-size: 15px;
+  padding: 8px 12px;
+  position: absolute;
+  bottom: 8px;
+  width: 100%;
+  text-align: center;
+}
+
+/* Number text (1/3 etc) */
+.numbertext {
+  color: #f2f2f2;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+/* The dots/bullets/indicators */
+.dot {
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #bbb;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active {
+  background-color: #717171;
+}
+
+/* Fading animation */
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4} 
+  to {opacity: 1}
+}
+
+/* On smaller screens, decrease text size */
+@media only screen and (max-width: 300px) {
+  .text {font-size: 11px}
+}
+
+
